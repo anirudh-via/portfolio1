@@ -4,9 +4,8 @@
 
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  background:
-    radial-gradient(circle at top, rgba(91, 141, 239, 0.18), transparent 30%),
-    linear-gradient(180deg, #07111f 0%, #0b1526 45%, #050b14 100%);
+  background: #f6f1e8;
+  color: #111111;
 }
 
 #root {

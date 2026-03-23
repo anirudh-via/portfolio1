@@ -52,7 +52,7 @@ const skills = ['Product strategy', 'Design systems', 'React', 'Node.js', 'Data 
 
 export default function App() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen text-black">
       <Hero />
 
       <section className="mx-auto max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
@@ -67,9 +67,9 @@ export default function App() {
             ['14', 'launches across SaaS, commerce, and climate'],
             ['3', 'disciplines blended: product, design, engineering'],
           ].map(([value, label]) => (
-            <div key={label} className="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-2xl shadow-black/20 backdrop-blur">
-              <p className="text-3xl font-extrabold tracking-tight text-sand-50">{value}</p>
-              <p className="mt-2 text-base leading-relaxed text-sand-200/80">{label}</p>
+            <div key={label} className="rounded-3xl border border-black/5 bg-white/70 p-5 shadow-lg shadow-black/5 backdrop-blur">
+              <p className="text-3xl font-extrabold tracking-tight text-black">{value}</p>
+              <p className="mt-2 text-base leading-relaxed text-black/70">{label}</p>
             </div>
           ))}
         </motion.div>
@@ -79,7 +79,7 @@ export default function App() {
         <SectionHeading
           eyebrow="Selected work"
           title="Case studies that balance craft, clarity, and measurable outcomes."
-          description="A portfolio should feel intentional. This concept uses a premium dark palette, editorial spacing, and concise storytelling to make each project feel high-value."
+          description="A portfolio should feel intentional. This concept uses a refined light palette, editorial spacing, and concise storytelling to make each project feel high-value."
         />
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {projects.map((project, index) => (
@@ -103,23 +103,23 @@ export default function App() {
             </div>
           </div>
 
-          <div className="rounded-[2rem] border border-brand-400/20 bg-brand-500/10 p-6 shadow-2xl shadow-brand-950/30 backdrop-blur">
-            <div className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand-400/15 px-4 py-2 text-base font-medium text-brand-100">
+          <div className="rounded-[2rem] border border-brand-400/20 bg-white/75 p-6 shadow-xl shadow-black/5 backdrop-blur">
+            <div className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand-400/15 px-4 py-2 text-base font-medium text-brand-700">
               <Sparkles className="h-5 w-5" />
               Recommended look & feel
             </div>
-            <h3 className="mt-5 text-2xl font-bold tracking-tight text-sand-50">Dark, elegant, and quietly technical.</h3>
-            <p className="mt-3 text-base leading-relaxed text-sand-200/80">
-              Use a charcoal foundation, warm off-white text, and one electric accent color. Pair rounded glassmorphism cards with strong typography and restrained motion.
+            <h3 className="mt-5 text-2xl font-bold tracking-tight text-black">Light, elegant, and quietly technical.</h3>
+            <p className="mt-3 text-base leading-relaxed text-black/70">
+              Use an off-white foundation, crisp black text, and one cool accent color. Pair soft elevated cards with strong typography and restrained motion.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {skills.map((skill) => (
                 <SkillPill key={skill} label={skill} />
               ))}
             </div>
-            <div className="mt-8 rounded-3xl bg-ink-900/80 p-5">
-              <p className="text-sm uppercase tracking-[0.3em] text-sand-300/60">Template guidance</p>
-              <ul className="mt-4 space-y-3 text-base leading-relaxed text-sand-100/85">
+            <div className="mt-8 rounded-3xl bg-[#efe7da] p-5">
+              <p className="text-sm uppercase tracking-[0.3em] text-black/45">Template guidance</p>
+              <ul className="mt-4 space-y-3 text-base leading-relaxed text-black/80">
                 <li>• Hero with a sharp one-line value proposition and two CTAs.</li>
                 <li>• 3 featured projects max, each with impact and stack.</li>
                 <li>• Short experience timeline instead of a dense resume dump.</li>
@@ -136,13 +136,13 @@ export default function App() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.4 }}
-          className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-brand-500/20 via-ink-900/90 to-ink-950 p-6 shadow-2xl shadow-black/30"
+          className="rounded-[2rem] border border-black/5 bg-gradient-to-br from-white via-[#f3ecdf] to-[#ebe2d3] p-6 shadow-xl shadow-black/5"
         >
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <p className="text-sm uppercase tracking-[0.3em] text-brand-100/80">Next step</p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight text-sand-50 md:text-4xl">If you like this direction, I can turn it into your full personal portfolio.</h2>
-              <p className="mt-3 text-base leading-relaxed text-sand-200/80">
+              <p className="text-sm uppercase tracking-[0.3em] text-brand-700/80">Next step</p>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight text-black md:text-4xl">If you like this direction, I can turn it into your full personal portfolio.</h2>
+              <p className="mt-3 text-base leading-relaxed text-black/70">
                 Replace the sample content with your real projects, metrics, bio, and links. The structure is already optimized for mobile and easy scanning.
               </p>
             </div>
@@ -151,16 +151,16 @@ export default function App() {
                 <Mail className="h-5 w-5" />
                 Contact
               </a>
-              <a href="#projects" className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3 text-base font-semibold text-sand-50 transition-all hover:bg-white/10 active:scale-[0.98]">
+              <a href="#projects" className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-black/10 bg-white/70 px-6 py-3 text-base font-semibold text-black transition-all hover:bg-white active:scale-[0.98]">
                 View projects
                 <ArrowRight className="h-5 w-5" />
               </a>
             </div>
           </div>
-          <div className="mt-6 flex flex-wrap gap-3 text-sand-200/80">
-            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/5 px-4 py-2"><Github className="h-5 w-5" /> github.com/alexmercer</span>
-            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/5 px-4 py-2"><Linkedin className="h-5 w-5" /> linkedin.com/in/alexmercer</span>
-            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/5 px-4 py-2"><Briefcase className="h-5 w-5" /> Available for senior product engineering roles</span>
+          <div className="mt-6 flex flex-wrap gap-3 text-black/75">
+            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/70 px-4 py-2"><Github className="h-5 w-5" /> github.com/alexmercer</span>
+            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/70 px-4 py-2"><Linkedin className="h-5 w-5" /> linkedin.com/in/alexmercer</span>
+            <span className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white/70 px-4 py-2"><Briefcase className="h-5 w-5" /> Available for senior product engineering roles</span>
           </div>
         </motion.div>
       </section>
